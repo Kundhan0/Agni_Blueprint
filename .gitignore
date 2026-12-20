@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv*/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local data, models, and outputs (keep directory structure via .gitkeep)
+data/raw/**/*
+!data/raw/**/.gitkeep
+data/processed/**/*
+!data/processed/**/.gitkeep
+data/validation/**/*
+!data/validation/**/.gitkeep
+data/datasets/industrial_blueprints/images/**/*
+data/*.db
+data/*.sqlite*
+models/checkpoints/**/*
+!models/checkpoints/**/.gitkeep
+outputs/**/*
+!outputs/**/.gitkeep
+
+# Environment & IDE
+.env
+.env.local
+frontend/.env
+frontend/.env.local
+.vscode/
+.idea/
+*.log

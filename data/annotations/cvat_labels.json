@@ -1,0 +1,127 @@
+[
+  {
+    "name": "wall",
+    "color": "#38bdf8",
+    "type": "any"
+  },
+  {
+    "name": "door",
+    "color": "#38bdf8",
+    "type": "any"
+  },
+  {
+    "name": "window",
+    "color": "#38bdf8",
+    "type": "any"
+  },
+  {
+    "name": "room",
+    "color": "#38bdf8",
+    "type": "polygon"
+  },
+  {
+    "name": "corridor",
+    "color": "#38bdf8",
+    "type": "polygon"
+  },
+  {
+    "name": "staircase",
+    "color": "#38bdf8",
+    "type": "polygon"
+  },
+  {
+    "name": "emergency_exit",
+    "color": "#38bdf8",
+    "type": "any"
+  },
+  {
+    "name": "electrical_panel",
+    "color": "#f59e0b",
+    "type": "rectangle"
+  },
+  {
+    "name": "transformer",
+    "color": "#f59e0b",
+    "type": "rectangle"
+  },
+  {
+    "name": "industrial_machine",
+    "color": "#f59e0b",
+    "type": "rectangle"
+  },
+  {
+    "name": "boiler",
+    "color": "#f59e0b",
+    "type": "rectangle"
+  },
+  {
+    "name": "furnace",
+    "color": "#f59e0b",
+    "type": "rectangle"
+  },
+  {
+    "name": "chemical_tank",
+    "color": "#f59e0b",
+    "type": "rectangle"
+  },
+  {
+    "name": "fuel_tank",
+    "color": "#f59e0b",
+    "type": "rectangle"
+  },
+  {
+    "name": "ventilation_unit",
+    "color": "#f59e0b",
+    "type": "rectangle"
+  },
+  {
+    "name": "fire_extinguisher",
+    "color": "#f43f5e",
+    "type": "rectangle"
+  },
+  {
+    "name": "fire_alarm",
+    "color": "#f43f5e",
+    "type": "rectangle"
+  },
+  {
+    "name": "smoke_detector",
+    "color": "#f43f5e",
+    "type": "rectangle"
+  },
+  {
+    "name": "sprinkler",
+    "color": "#f43f5e",
+    "type": "rectangle"
+  },
+  {
+    "name": "fire_hose",
+    "color": "#f43f5e",
+    "type": "rectangle"
+  },
+  {
+    "name": "emergency_sign",
+    "color": "#f43f5e",
+    "type": "rectangle"
+  },
+  {
+    "name": "room_label",
+    "color": "#a855f7",
+    "type": "rectangle"
+  },
+  {
+    "name": "equipment_label",
+    "color": "#a855f7",
+    "type": "rectangle"
+  },
+  {
+    "name": "dimension",
+    "color": "#a855f7",
+    "type": "rectangle"
+  },
+  {
+    "name": "safety_annotation",
+    "color": "#a855f7",
+    "type": "rectangle"
+  }
+]

@@ -1,0 +1,48 @@
+<View>
+  <Header value="Industrial Blueprint AI - Stage 7 Annotation Interface"/>
+  <Image name="blueprint" value="$image" zoom="true" zoomControl="true" rotateControl="true"/>
+
+  <Header value="1. Structural Polygons (Rooms, Corridors, Staircases, Walls)"/>
+  <PolygonLabels name="structure_polygons" toName="blueprint" strokeWidth="2" pointSize="small">
+    <Label value="wall" background="#38bdf8"/>
+    <Label value="door" background="#38bdf8"/>
+    <Label value="window" background="#38bdf8"/>
+    <Label value="room" background="#38bdf8"/>
+    <Label value="corridor" background="#38bdf8"/>
+    <Label value="staircase" background="#38bdf8"/>
+    <Label value="emergency_exit" background="#38bdf8"/>
+  </PolygonLabels>
+
+  <Header value="2. Industrial Equipment Bounding Boxes"/>
+  <RectangleLabels name="equipment_boxes" toName="blueprint" strokeWidth="2">
+    <Label value="electrical_panel" background="#f59e0b"/>
+    <Label value="transformer" background="#f59e0b"/>
+    <Label value="industrial_machine" background="#f59e0b"/>
+    <Label value="boiler" background="#f59e0b"/>
+    <Label value="furnace" background="#f59e0b"/>
+    <Label value="chemical_tank" background="#f59e0b"/>
+    <Label value="fuel_tank" background="#f59e0b"/>
+    <Label value="ventilation_unit" background="#f59e0b"/>
+  </RectangleLabels>
+
+  <Header value="3. Fire Safety Symbol Bounding Boxes"/>
+  <RectangleLabels name="fire_safety_boxes" toName="blueprint" strokeWidth="2">
+    <Label value="fire_extinguisher" background="#f43f5e"/>
+    <Label value="fire_alarm" background="#f43f5e"/>
+    <Label value="smoke_detector" background="#f43f5e"/>
+    <Label value="sprinkler" background="#f43f5e"/>
+    <Label value="fire_hose" background="#f43f5e"/>
+    <Label value="emergency_sign" background="#f43f5e"/>
+  </RectangleLabels>
+
+  <Header value="4. Blueprint Text &amp; OCR Regions"/>
+  <RectangleLabels name="text_boxes" toName="blueprint" strokeWidth="1">
+    <Label value="room_label" background="#a855f7"/>
+    <Label value="equipment_label" background="#a855f7"/>
+    <Label value="dimension" background="#a855f7"/>
+    <Label value="safety_annotation" background="#a855f7"/>
+  </RectangleLabels>
+
+  <TextArea name="transcription" toName="blueprint" editable="true" perRegion="true"
+            placeholder="Exact label / unit / normalized English text"/>
+</View>

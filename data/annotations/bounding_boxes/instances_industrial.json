@@ -1,0 +1,88 @@
+{
+  "info": {
+    "description": "Industrial Blueprint AI Verified Dataset",
+    "version": "1.0.0"
+  },
+  "images": [
+    {
+      "id": 1,
+      "file_name": "bp_1f9a378acb5d_p1.png",
+      "width": 1600,
+      "height": 1107,
+      "blueprint_id": "bp_1f9a378acb5d"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 4,
+      "bbox": [
+        539,
+        540,
+        28,
+        28
+      ],
+      "area": 784.0,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "electrical_panel"
+    },
+    {
+      "id": 2,
+      "name": "transformer"
+    },
+    {
+      "id": 3,
+      "name": "industrial_machine"
+    },
+    {
+      "id": 4,
+      "name": "boiler"
+    },
+    {
+      "id": 5,
+      "name": "furnace"
+    },
+    {
+      "id": 6,
+      "name": "chemical_tank"
+    },
+    {
+      "id": 7,
+      "name": "fuel_tank"
+    },
+    {
+      "id": 8,
+      "name": "ventilation_unit"
+    },
+    {
+      "id": 9,
+      "name": "fire_extinguisher"
+    },
+    {
+      "id": 10,
+      "name": "fire_alarm"
+    },
+    {
+      "id": 11,
+      "name": "smoke_detector"
+    },
+    {
+      "id": 12,
+      "name": "sprinkler"
+    },
+    {
+      "id": 13,
+      "name": "fire_hose"
+    },
+    {
+      "id": 14,
+      "name": "emergency_sign"
+    }
+  ]
+}

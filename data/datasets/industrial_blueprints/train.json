@@ -1,0 +1,10 @@
+[
+  {
+    "blueprint_id": "bp_1f9a378acb5d",
+    "factory_id": "fac_train_01",
+    "image_path": "/home/kundhan/Documents/Blueprint_Ai_Shareable/Blueprint Ai/data/datasets/industrial_blueprints/images/bp_1f9a378acb5d_p1.png",
+    "mask_path": "/home/kundhan/Documents/Blueprint_Ai_Shareable/Blueprint Ai/data/annotations/wall_annotations/bp_1f9a378acb5d_p1_mask.png",
+    "num_rooms": 1,
+    "num_equipment": 1
+  }
+]

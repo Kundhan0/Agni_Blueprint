@@ -1,0 +1,38 @@
+# === Stage 1: Core API, Database, Validation, Storage, Events ===
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.12
+sqlalchemy>=2.0.35
+psycopg[binary]>=3.2.0
+geoalchemy2>=0.15.2
+alembic>=1.14.0
+redis>=5.2.0
+pillow>=11.0.0
+pyyaml>=6.0.2
+httpx>=0.27.2
+pytest>=8.3.0
+
+# === Stage 2: Blueprint Parsing & Preprocessing ===
+PyMuPDF>=1.24.14
+ezdxf>=1.3.4
+opencv-python>=4.10.0
+numpy>=1.26.4,<2.2.0
+svgpathtools>=1.6.1
+
+# === Stage 3-5: OCR, Geometry & Room Reconstruction ===
+shapely>=2.0.6
+networkx>=3.4.2
+rapidocr-onnxruntime>=1.4.0
+# Optional alternative OCR engines:
+# paddleocr>=2.9.1
+# pytesseract>=0.3.13
+
+# === Stage 7: Deep Learning & Evaluation ===
+tensorflow>=2.18.0
+scikit-learn>=1.5.2
+
+# === Optional Stage 2/3 BIM (Priority 3) ===
+# ifcopenshell>=0.8.0
