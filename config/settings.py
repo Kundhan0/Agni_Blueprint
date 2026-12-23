@@ -23,7 +23,7 @@ class Settings(BaseSettings):
     APP_ENV: str = "development"
     DEBUG: bool = True
     API_HOST: str = "0.0.0.0"
-    API_PORT: int = 8000
+    API_PORT: int = 8001
     API_KEY: str = ""
 
     DATABASE_URL: str = f"sqlite:///{(PROJECT_ROOT / 'data' / 'blueprint_ai.db').as_posix()}"

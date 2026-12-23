@@ -25,7 +25,7 @@ def create_app() -> FastAPI:
     settings = get_settings()
     app = FastAPI(
         title=settings.APP_NAME,
-        version="0.1.0-stage1",
+        version="1.0.0",
         description="Industrial Blueprint Understanding AI for fire prediction, prevention, and emergency response.",
         lifespan=lifespan,
     )
@@ -58,8 +58,10 @@ def create_app() -> FastAPI:
     def health_check():
         return {
             "status": "ok",
+            "service": "agni-blueprint-ai",
             "app": settings.APP_NAME,
-            "stage": "stage_1",
+            "version": "1.0.0",
+            "stage": "production_ready",
             "storage_backend": settings.STORAGE_BACKEND,
             "database_driver": settings.DATABASE_URL.split(":")[0],
             "supported_formats": sorted(settings.allowed_extension_set),
